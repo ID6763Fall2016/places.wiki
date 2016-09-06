@@ -4,3 +4,6 @@
 Clark, Lois, Hareen
 
 [[https://github.com/ID6763Fall2016/places/blob/master/IMG_1123.JPG]]
+
+[[https://github.com/ID6763Fall2016/places/blob/master/IMG_1872.JPG]]
+Team5
