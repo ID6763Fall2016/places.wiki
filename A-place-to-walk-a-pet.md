@@ -4,3 +4,4 @@
 [[https://github.com/ID6763Fall2016/places/blob/master/IMG_2498.JPG]]
 Clark, Lois, Hareen
 [[https://github.com/ID6763Fall2016/places/blob/master/IMG_1863.JPG]]
+[[https://github.com/ID6763Fall2016/places/blob/master/Pet.jpg]]
