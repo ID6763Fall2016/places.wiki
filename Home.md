@@ -1,4 +1,4 @@
- - [A place to read a book]
+ - [[A place to read a book]]
  - A place to have an argument
 
  - An uncomfortable place to sit
