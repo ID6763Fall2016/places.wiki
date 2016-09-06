@@ -5,3 +5,5 @@
 Clark, Lois, Hareen
 [[https://github.com/ID6763Fall2016/places/blob/master/IMG_1863.JPG]]
 [[https://github.com/ID6763Fall2016/places/blob/master/Pet.jpg]]
+
+[[https://github.com/ID6763Fall2016/places/blob/master/group-4-walk-pet.jpg]]
