@@ -5,3 +5,5 @@
 Clark, Lois, Hareen
 
 [[https://github.com/ID6763Fall2016/places/blob/master/IMG_1122.JPG]]
+
+[[https://github.com/ID6763Fall2016/places/blob/master/group-4-healed.jpg]]
