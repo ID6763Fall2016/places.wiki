@@ -1,4 +1,5 @@
  - A place to read a book
+[[https://github.com/ID6763Fall2016/places/blob/master/IMG_2494.JPG]]
 
  - A place to have an argument
 
